@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 28" width="100%">
+  <defs>
+    <linearGradient id="line-light" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#0284c7" stop-opacity="0"/>
+      <stop offset="38%" stop-color="#0284c7" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#0284c7" stop-opacity="0.9"/>
+      <stop offset="62%" stop-color="#0284c7" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#0284c7" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .star-c { transform-origin: 450px 14px; animation: spinGlow 6s ease-in-out infinite; }
+    @keyframes spinGlow { 0%, 100% { opacity: 0.7; transform: scale(0.95); } 50% { opacity: 1; transform: scale(1.15); } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <rect x="40" y="13.2" width="820" height="1.5" fill="url(#line-light)"/>
+  <circle cx="416" cy="14" r="1.5" fill="#0284c7" opacity="0.75"/>
+  <circle cx="484" cy="14" r="1.5" fill="#0284c7" opacity="0.75"/>
+  <path class="star-c" d="M450 5 L452.2 11.8 L459 14 L452.2 16.2 L450 23 L447.8 16.2 L441 14 L447.8 11.8 Z" fill="#0284c7"/>
+</svg>

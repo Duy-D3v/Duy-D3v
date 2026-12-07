@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" width="100%" role="img" aria-label="Dang Hoang Anh Duy - Software Engineering and AI Builder">
+  <defs>
+    <linearGradient id="bg-light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#eef2f6"/>
+    </linearGradient>
+    <radialGradient id="nebula-light" cx="50%" cy="42%" r="58%">
+      <stop offset="0%" stop-color="#bae6fd" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#f8fafc" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="orbit-light" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#0284c7" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#0284c7" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#0284c7" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .s1 { animation: twinkleA 3.8s ease-in-out infinite; }
+    .s2 { animation: twinkleB 5.2s ease-in-out infinite; }
+    .s3 { animation: twinkleC 4.4s ease-in-out infinite; }
+    .pulse-star { transform-origin: 450px 38px; animation: pulseStar 4s ease-in-out infinite; }
+    @keyframes twinkleA { 0%, 100% { opacity: 0.25; } 50% { opacity: 0.95; } }
+    @keyframes twinkleB { 0%, 100% { opacity: 0.85; } 50% { opacity: 0.20; } }
+    @keyframes twinkleC { 0%, 100% { opacity: 0.35; } 45% { opacity: 1.0; } }
+    @keyframes pulseStar { 0%, 100% { opacity: 0.65; transform: scale(0.92); } 50% { opacity: 1; transform: scale(1.1); } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <rect width="900" height="220" rx="14" fill="url(#bg-light)"/>
+  <rect width="900" height="220" rx="14" fill="url(#nebula-light)"/>
+  <rect x="0.75" y="0.75" width="898.5" height="218.5" rx="13.5" fill="none" stroke="#cbd5e1" stroke-width="1.2"/>
+  <circle class="s1" cx="844.0" cy="165.4" r="1.1" fill="#0284c7"/>
+  <circle class="s2" cx="141.4" cy="77.1" r="1.3" fill="#0284c7"/>
+  <circle class="s3" cx="90.4" cy="29.6" r="2.0" fill="#0284c7"/>
+  <circle class="s1" cx="715.6" cy="201.3" r="1.1" fill="#0284c7"/>
+  <circle class="s2" cx="482.0" cy="182.3" r="1.1" fill="#0284c7"/>
+  <circle class="s3" cx="27.8" cy="52.4" r="1.6" fill="#0284c7"/>
+  <circle class="s1" cx="127.0" cy="53.2" r="1.6" fill="#0284c7"/>
+  <circle class="s2" cx="764.8" cy="137.2" r="1.6" fill="#0284c7"/>
+  <circle class="s3" cx="577.9" cy="205.5" r="2.0" fill="#0284c7"/>
+  <circle class="s1" cx="269.5" cy="15.8" r="2.0" fill="#0284c7"/>
+  <circle class="s2" cx="840.4" cy="124.2" r="0.9" fill="#0284c7"/>
+  <circle class="s3" cx="42.6" cy="83.4" r="2.0" fill="#0284c7"/>
+  <circle class="s1" cx="627.5" cy="180.3" r="1.6" fill="#0284c7"/>
+  <circle class="s2" cx="599.5" cy="170.3" r="1.6" fill="#0284c7"/>
+  <circle class="s3" cx="585.1" cy="44.9" r="0.9" fill="#0284c7"/>
+  <circle class="s1" cx="765.5" cy="176.8" r="2.0" fill="#0284c7"/>
+  <circle class="s2" cx="624.1" cy="164.7" r="1.1" fill="#0284c7"/>
+  <circle class="s3" cx="20.3" cy="108.4" r="1.6" fill="#0284c7"/>
+  <circle class="s1" cx="761.6" cy="133.9" r="0.9" fill="#0284c7"/>
+  <circle class="s2" cx="818.9" cy="25.0" r="1.3" fill="#0284c7"/>
+  <circle class="s3" cx="523.3" cy="180.3" r="2.0" fill="#0284c7"/>
+  <circle class="s1" cx="560.9" cy="41.6" r="1.3" fill="#0284c7"/>
+  <circle class="s2" cx="591.0" cy="27.5" r="2.0" fill="#0284c7"/>
+  <circle class="s3" cx="734.7" cy="37.4" r="0.9" fill="#0284c7"/>
+  <circle class="s1" cx="421.2" cy="43.2" r="0.9" fill="#0284c7"/>
+  <circle class="s2" cx="571.6" cy="48.1" r="2.0" fill="#0284c7"/>
+  <circle class="s3" cx="62.8" cy="138.8" r="1.1" fill="#0284c7"/>
+  <circle class="s1" cx="531.2" cy="200.9" r="2.0" fill="#0284c7"/>
+  <circle class="s2" cx="260.9" cy="189.4" r="2.0" fill="#0284c7"/>
+  <circle class="s3" cx="644.4" cy="19.2" r="1.3" fill="#0284c7"/>
+  <circle class="s1" cx="652.7" cy="28.3" r="1.6" fill="#0284c7"/>
+  <circle class="s2" cx="406.2" cy="171.4" r="1.1" fill="#0284c7"/>
+  <circle class="s3" cx="51.6" cy="36.8" r="1.3" fill="#0284c7"/>
+  <circle class="s1" cx="487.3" cy="184.4" r="1.6" fill="#0284c7"/>
+  <circle class="s2" cx="636.1" cy="44.4" r="1.6" fill="#0284c7"/>
+  <circle class="s3" cx="566.1" cy="202.5" r="1.1" fill="#0284c7"/>
+  <circle class="s1" cx="35.7" cy="30.2" r="2.0" fill="#0284c7"/>
+  <circle class="s2" cx="195.0" cy="40.8" r="1.6" fill="#0284c7"/>
+  <circle class="s3" cx="454.3" cy="176.3" r="0.9" fill="#0284c7"/>
+  <circle class="s1" cx="679.3" cy="179.1" r="1.3" fill="#0284c7"/>
+  <circle class="s2" cx="301.3" cy="44.9" r="0.9" fill="#0284c7"/>
+  <circle class="s3" cx="147.2" cy="75.2" r="0.9" fill="#0284c7"/>
+  <circle class="s1" cx="84.3" cy="99.1" r="0.9" fill="#0284c7"/>
+  <circle class="s2" cx="736.8" cy="27.3" r="1.6" fill="#0284c7"/>
+  <circle class="s3" cx="514.4" cy="203.9" r="1.3" fill="#0284c7"/>
+  <circle class="s1" cx="599.5" cy="34.7" r="0.9" fill="#0284c7"/>
+  <ellipse cx="450" cy="112" rx="370" ry="82" fill="none" stroke="url(#orbit-light)" stroke-width="1" stroke-dasharray="4 6" opacity="0.55"/>
+  <g class="pulse-star">
+    <path d="M450 28 L452.6 35.4 L460 38 L452.6 40.6 L450 48 L447.4 40.6 L440 38 L447.4 35.4 Z" fill="#0284c7"/>
+  </g>
+  <g transform="translate(305, 56)">
+    <rect x="0" y="0" width="290" height="22" rx="11" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+    <text x="145" y="14.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1.4" fill="#0284c7">UIT VNU-HCM · AI &amp; FULL-STACK</text>
+  </g>
+  <text x="450" y="122" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="33" font-weight="700" letter-spacing="1.2" fill="#0f172a">&#272;&#7862;NG HO&#192;NG ANH DUY</text>
+  <text x="450" y="151" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="500" letter-spacing="0.6" fill="#475569">Duy Dang (@Duy-D3v) · Software Engineering &amp; AI Builder</text>
+  <text x="450" y="188" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="1.1" fill="#475569">portfolio.duydev.cloud  ·  studio.duydev.cloud  ·  dandanait.vercel.app</text>
+</svg>
