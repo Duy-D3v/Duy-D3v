@@ -150,15 +150,6 @@
 </p>
 
 <p>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Duy-D3v&theme=tokyonight" alt="Duy-D3v GitHub Stats" height="190" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Duy-D3v&theme=tokyonight" alt="Duy-D3v Top Languages" height="190" />
-</p>
-
-<p>
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=Duy-D3v&theme=tokyonight&hide_border=true&background=1a1b27&ring=7aa2f7&fire=7dcfff&currStreakLabel=7aa2f7" alt="Duy-D3v GitHub Streak Stats" />
-</p>
-
-<p>
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:04050a,50:1e3a5f,100:04050a&height=110&section=footer" alt="Footer Wave" width="100%" />
 </p>
 
